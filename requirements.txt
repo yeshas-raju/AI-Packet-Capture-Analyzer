@@ -1,0 +1,3 @@
+scapy
+google-genai
+python-dotenv
